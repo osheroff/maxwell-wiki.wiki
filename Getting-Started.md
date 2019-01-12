@@ -27,4 +27,4 @@ $ bin/maxwell --user='maxwell' --password='XXXXXX' --host='127.0.0.1' --producer
 ```
 
 ## What else relates?
-[Downloading Maxwell](download), [Row-based replication](mysql#row-based), [Permissions](mysql#permissions), [Producers](producers) 
+[Downloading Maxwell](download), [Row-based replication](Mysql-Configuration#row-based), [Permissions](mysql#permissions), [Producers](producers) 
