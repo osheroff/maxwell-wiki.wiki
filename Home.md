@@ -20,4 +20,4 @@ mysql> insert into `test`.`maxwell` set id = 1, daemon = 'Stanislaw Lem';
 
 ## What else relates to this?
 
-[Getting Started](getting-started), [Configuration](configuration), [How it works](how it works)
+[Getting Started](Getting-Started), [Configuration](configuration), [How it works](how it works)
